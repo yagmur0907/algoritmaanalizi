@@ -1,0 +1,41 @@
+{
+  "date": "2026-11-29T19:02:43",
+  "os": "Windows-11-10.0.26200-SP0",
+  "python": "3.13.1",
+  "cpu": "13th Gen Intel(R) Core(TM) i7-13620H",
+  "cpu_cores_physical": 10,
+  "cpu_cores_logical": 16,
+  "ram_gb": 31.6,
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU, 566.07",
+  "gpu_used_in_experiments": false,
+  "library_versions": {
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "psutil": "7.2.2",
+    "codecarbon": "3.3.3",
+    "threadpoolctl": "3.8.0",
+    "matplotlib": "3.11.2"
+  },
+  "energy_method": "E = P_avg x T; P = idle + (TDP-idle) x cpu_util + RAM (tahmin)",
+  "cpu_tdp_w_assumed": 45.0,
+  "idle_w_assumed": 5.0,
+  "n_jobs": -1,
+  "pin_cpu": null,
+  "dataset": {
+    "name": "Adult Census Income (OpenML id 1590)",
+    "source": "https://www.openml.org/d/1590",
+    "target": "class (>50K = 1, <=50K = 0)",
+    "n_samples": 48842,
+    "n_train": 39073,
+    "n_test": 9769,
+    "n_features_raw": 14,
+    "n_numeric": 6,
+    "n_categorical": 8,
+    "n_features_encoded": 105,
+    "n_classes": 2,
+    "positive_class_rate": 0.23928176569346055,
+    "split": "stratified 80/20, seed=42"
+  }
+}
